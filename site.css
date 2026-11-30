@@ -1,15 +1,15 @@
 @import url("https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap");
 
 :root {
-  --bg: #05080e;
-  --bg-2: #0a1018;
-  --text: #f3f6fb;
-  --muted: #9aa8bd;
-  --line: rgba(154, 168, 189, 0.16);
-  --cyan: #4fd1e0;
-  --emerald: #34d399;
-  --amber: #f5b942;
-  --ink: #031018;
+  --bg: #071018;
+  --bg-2: #0e1822;
+  --text: #f7fafc;
+  --muted: #b4c0d0;
+  --line: rgba(180, 192, 208, 0.18);
+  --cyan: #6ed7e4;
+  --emerald: #4ade80;
+  --amber: #f6c35b;
+  --ink: #042018;
   --max: 1120px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
