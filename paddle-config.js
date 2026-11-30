@@ -14,7 +14,7 @@ const TriPulsePaddleEnvironments = {
     sellerName: "Black Cap Studio",
     productId: "pro_01m8nq8dedznavze785eg58bhv",
     clientToken: "test_5abd6fce492656a24e8aa2a0039",
-    pagesUrl: "https://blmim.github.io/tripulse/pricing.html",
+    pagesUrl: "https://blmim.github.io/pricing.html",
     entitlementsApiUrl: "",
     prices: {
       monthly: "pri_01m8nq8dp8tm814ehd2hswyzxw",
@@ -38,7 +38,7 @@ const TriPulsePaddleEnvironments = {
     sellerName: "Black Cap Studio",
     productId: "pro_01m8nsq8rrjd3tezmge595nd65",
     clientToken: "live_1d2f57df27dce060af4eecb88f6",
-    pagesUrl: "https://blmim.github.io/tripulse/pricing.html",
+    pagesUrl: "https://blmim.github.io/pricing.html",
     entitlementsApiUrl: "",
     prices: {
       monthly: "pri_01m8nsq926b89a6y42ndeh3x2v",
