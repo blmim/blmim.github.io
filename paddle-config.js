@@ -39,7 +39,7 @@ const TriPulsePaddleEnvironments = {
     productId: "pro_01m8nsq8rrjd3tezmge595nd65",
     clientToken: "live_1d2f57df27dce060af4eecb88f6",
     pagesUrl: "https://blmim.github.io/pricing.html",
-    entitlementsApiUrl: "",
+    entitlementsApiUrl: "https://tripulse-paddle-webhook.dynamic-stingray.workers.dev",
     prices: {
       monthly: "pri_01m8nsq926b89a6y42ndeh3x2v",
       annual: "pri_01m8nsq9bd9xj5a02nn8w9j8fs",
@@ -54,8 +54,8 @@ const TriPulsePaddleEnvironments = {
   }
 };
 
-/** Keep "sandbox" until website approval + verification; then set to "live" */
-const TriPulsePaddleActive = "sandbox";
+/** Live: domain approved, default payment link set, verification completed */
+const TriPulsePaddleActive = "live";
 
 const TriPulsePaddleConfig = {
   active: TriPulsePaddleActive,
