@@ -3,38 +3,140 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>TriPulse by Black Cap Studio</title>
+    <title>TriPulse — AI Time Tracking by Black Cap Studio</title>
+    <meta
+      name="description"
+      content="TriPulse tracks AI session time across Gemini, ChatGPT, and Claude. Local-first privacy, Pro exports, and a platform expanding with the AI workforce."
+    />
+    <link rel="icon" href="icons/icon48.png" />
     <link rel="stylesheet" href="site.css" />
   </head>
   <body>
-    <main class="wrap">
+    <header class="topnav" id="topnav">
+      <a class="brand" href="index.html">
+        <img src="icons/tripulse-512.png" alt="" width="28" height="28" />
+        TriPulse
+      </a>
       <nav>
-        <a class="brand" href="index.html">TriPulse</a>
+        <a class="hide-sm" href="#product">Product</a>
+        <a class="hide-sm" href="#expanding">Roadmap</a>
         <a href="pricing.html">Pricing</a>
+        <a class="btn btn-primary" href="pricing.html">Get Pro</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-label="TriPulse hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero.jpg" alt="" />
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="brand-mark">
+          <img src="icons/tripulse-512.png" alt="" width="42" height="42" />
+          TriPulse
+        </div>
+        <h1>Own every minute your AI work takes.</h1>
+        <p class="lede">
+          Local-first time tracking across Gemini, ChatGPT, and Claude — built for builders who are scaling how they ship with AI.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="pricing.html">See plans</a>
+          <a class="btn btn-ghost" href="#product">How it works</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="product">
+      <div class="split">
+        <div class="visual">
+          <img src="assets/product.jpg" alt="TriPulse floating HUD concept on a dark workspace" />
+        </div>
+        <div>
+          <div class="section-head">
+            <span class="eyebrow">Product</span>
+            <h2>A live pulse for every AI session.</h2>
+            <p>
+              TriPulse sits beside your chat tools with a floating HUD, turn stamps, and exports that turn AI hours into client-ready proof.
+            </p>
+          </div>
+          <ul class="feature-list">
+            <li>
+              <strong>Multi-model coverage</strong>
+              Track Gemini, ChatGPT, and Claude in one rhythm — same workflow, same truth.
+            </li>
+            <li>
+              <strong>Privacy by architecture</strong>
+              Session data stays on-device by default. Chats are not uploaded for ads or training.
+            </li>
+            <li>
+              <strong>Pro for operators</strong>
+              Full exports, invoices, pause/resume, custom Arena identity, and Workspace Studio.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="expand-band" id="expanding">
+      <div class="bg" aria-hidden="true">
+        <img src="assets/expand.jpg" alt="" />
+      </div>
+      <div class="section">
+        <div class="section-head">
+          <span class="eyebrow">Expanding</span>
+          <h2>Built for an AI stack that keeps growing.</h2>
+          <p>
+            Black Cap Studio is expanding TriPulse from a focused tracker into an operating layer for AI-heavy work — more surfaces, sharper reporting, stronger teams.
+          </p>
+        </div>
+        <div class="roadmap">
+          <article>
+            <div class="phase">Now</div>
+            <h3>Core platforms live</h3>
+            <p>Gemini, ChatGPT, and Claude tracking with local privacy and Pro monetization via Paddle.</p>
+          </article>
+          <article>
+            <div class="phase">Next</div>
+            <h3>Deeper workspace intelligence</h3>
+            <p>Richer project telemetry, client packs, and Arena growth for studios shipping with AI daily.</p>
+          </article>
+          <article>
+            <div class="phase">Beyond</div>
+            <h3>More AI surfaces</h3>
+            <p>Expanding coverage as new assistants become part of professional workflows — one pulse across them.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-band">
+      <span class="eyebrow">Checkout</span>
+      <h2>Start free. Upgrade when the hours matter.</h2>
+      <p>
+        Secure payments by Paddle. Transparent pricing for Monthly, Yearly, and Lifetime Pro.
+      </p>
+      <div class="hero-actions" style="justify-content: center">
+        <a class="btn btn-primary" href="pricing.html">Open pricing</a>
+        <a class="btn btn-ghost" href="mailto:blackcapsamir.support@gmail.com">Talk to us</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div>© <span id="y"></span> Black Cap Studio · TriPulse</div>
+      <div class="footer-links">
         <a href="terms.html">Terms</a>
         <a href="privacy.html">Privacy</a>
         <a href="refund.html">Refunds</a>
-      </nav>
-
-      <div class="card">
-        <h1>Measure AI work.<br />Keep chats private.</h1>
-        <p class="meta">Black Cap Studio · Merchant of Record: Paddle</p>
-        <p>
-          TriPulse is a Chrome extension that tracks time across Gemini, ChatGPT, and Claude.
-          Session data stays on your device by default. Pro unlocks exports, billing tools,
-          custom Arena identity, and Workspace Studio.
-        </p>
-        <p>
-          Questions or billing support:
-          <a href="mailto:blackcapsamir.support@gmail.com">blackcapsamir.support@gmail.com</a>
-        </p>
-        <a class="home-cta" href="pricing.html">View pricing</a>
+        <a href="mailto:blackcapsamir.support@gmail.com">Contact</a>
       </div>
+    </footer>
 
-      <p class="footer-note">
-        © <span id="y"></span> Black Cap Studio. All rights reserved.
-      </p>
-    </main>
-    <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+      const nav = document.getElementById("topnav");
+      const onScroll = () => nav.classList.toggle("is-solid", window.scrollY > 24);
+      onScroll();
+      window.addEventListener("scroll", onScroll, { passive: true });
+    </script>
   </body>
 </html>
