@@ -464,11 +464,31 @@ a { color: inherit; }
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
 }
 
+.shot-frame figcaption {
+  padding: 10px 14px 0;
+  color: var(--cyan);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
 .shot-frame img {
   width: 100%;
   height: auto;
   object-fit: contain;
   background: #02040a;
+}
+
+.shot-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.proof-row.stacked {
+  grid-template-columns: 1fr;
 }
 
 .roadmap-rich ul {
@@ -580,7 +600,8 @@ a { color: inherit; }
   .niche-grid,
   .proof-row,
   .feature-block,
-  .feature-block.reverse {
+  .feature-block.reverse,
+  .shot-pair {
     grid-template-columns: 1fr;
     direction: ltr;
   }
