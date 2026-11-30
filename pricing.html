@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TriPulse Pro — Pricing</title>
+    <link rel="stylesheet" href="pricing.css" />
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <img src="icons/icon48.png" alt="TriPulse" width="48" height="48" />
+        <h1>TriPulse Pro</h1>
+        <p>Secure checkout powered by Paddle</p>
+        <div class="billing-toggle" role="group" aria-label="Billing period">
+          <button type="button" class="toggle active" data-interval="month">Monthly</button>
+          <button type="button" class="toggle" data-interval="year">Yearly</button>
+        </div>
+      </header>
+
+      <section class="tiers" id="tiers" aria-live="polite"></section>
+
+      <p class="status" id="status">Loading localized prices…</p>
+      <p class="test-hint">
+        Sandbox test card <code>4242 4242 4242 4242</code> · any future expiry · any CVC
+      </p>
+      <p class="test-hint">
+        <a href="index.html" style="color:#93a0b4">Home</a> ·
+        <a href="terms.html" style="color:#93a0b4">Terms</a> ·
+        <a href="privacy.html" style="color:#93a0b4">Privacy</a> ·
+        <a href="refund.html" style="color:#93a0b4">Refunds</a> ·
+        <a href="mailto:blackcapsamir.support@gmail.com" style="color:#93a0b4">Contact</a>
+      </p>
+    </main>
+    <script src="paddle-config.js"></script>
+    <script src="pricing.js"></script>
+  </body>
+</html>

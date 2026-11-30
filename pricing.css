@@ -1,0 +1,130 @@
+:root {
+  --bg: #05080f;
+  --panel: #0c1220;
+  --line: #1e293b;
+  --text: #e8eef7;
+  --muted: #8b9bb4;
+  --cyan: #38bdf8;
+  --emerald: #10b981;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(90% 60% at 50% -10%, rgba(56, 189, 248, 0.14), transparent 55%),
+    linear-gradient(180deg, #070b14, var(--bg));
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.page {
+  width: min(960px, 92vw);
+  margin: 0 auto;
+  padding: 40px 0 64px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.hero img { border-radius: 12px; }
+.hero h1 { margin: 12px 0 6px; font-size: 2rem; }
+.hero p { margin: 0 0 18px; color: var(--muted); }
+
+.billing-toggle {
+  display: inline-flex;
+  gap: 6px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(12, 18, 32, 0.9);
+}
+
+.toggle {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  padding: 8px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.toggle.active {
+  background: linear-gradient(135deg, #22d3ee, #10b981);
+  color: #041018;
+}
+
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.tier {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(12, 18, 32, 0.92);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 280px;
+}
+
+.tier.featured {
+  border-color: rgba(56, 189, 248, 0.55);
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.2);
+}
+
+.tier h2 { margin: 0; font-size: 1.15rem; }
+.tier .desc { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.tier .price {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.tier .price span {
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+.tier ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  flex: 1;
+}
+.tier button {
+  margin-top: auto;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(135deg, #22d3ee, #10b981);
+  color: #041018;
+}
+.tier button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.status, .test-hint {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.status.error { color: #f87171; }
+.status.ok { color: var(--emerald); }
+.test-hint code { color: #c7d2fe; }
+
+@media (max-width: 800px) {
+  .tiers { grid-template-columns: 1fr; }
+}

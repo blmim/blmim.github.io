@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Welcome to TriPulse Pro</title>
+    <link rel="stylesheet" href="pricing.css" />
+  </head>
+  <body>
+    <main class="page" style="text-align:center;padding-top:80px">
+      <img src="icons/icon48.png" alt="TriPulse" width="48" height="48" />
+      <h1>Welcome to Pro</h1>
+      <p class="status ok" id="status">Payment received. Unlocking TriPulse…</p>
+      <p class="test-hint">Return to the TriPulse Chrome extension popup to use Pro.</p>
+    </main>
+    <script>
+      (() => {
+        const params = new URLSearchParams(location.search);
+        const extId = params.get("ext") || "";
+        const status = document.getElementById("status");
+        const txn =
+          params.get("_ptxn") ||
+          params.get("transaction_id") ||
+          params.get("txn") ||
+          "";
+
+        const payload = {
+          transactionId: txn,
+          plan: params.get("plan") || "unknown",
+          raw: Object.fromEntries(params.entries())
+        };
+
+        function done(ok, message) {
+          status.textContent = message;
+          status.className = ok ? "status ok" : "status error";
+        }
+
+        try {
+          if (!extId || typeof chrome === "undefined" || !chrome.runtime?.sendMessage) {
+            done(
+              true,
+              "Payment complete. Open the TriPulse extension — Pro unlocks when checkout finishes from the popup flow."
+            );
+            return;
+          }
+          chrome.runtime.sendMessage(
+            extId,
+            { type: "UNLOCK_PADDLE_PRO", payload },
+            (res) => {
+              if (chrome.runtime.lastError || !res?.ok) {
+                done(
+                  false,
+                  res?.error ||
+                    chrome.runtime.lastError?.message ||
+                    "Payment succeeded. If Pro is not unlocked, reopen Upgrade from the extension."
+                );
+                return;
+              }
+              done(true, "Pro unlocked. You can close this tab and return to TriPulse.");
+            }
+          );
+        } catch (err) {
+          done(false, String(err?.message || err));
+        }
+      })();
+    </script>
+  </body>
+</html>
