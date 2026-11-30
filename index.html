@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>TriPulse — AI Time Tracking by Black Cap Studio</title>
+    <title>TriPulse — Know which AI you use most & how long you spend</title>
     <meta
       name="description"
-      content="TriPulse tracks AI session time across Gemini, ChatGPT, and Claude. Local-first privacy, Pro exports, and a platform expanding with the AI workforce."
+      content="TriPulse is a Chrome extension that tracks time and prompts across Gemini, ChatGPT, and Claude. See which model you use most, bill clients, and keep chat private on-device."
     />
     <link rel="icon" href="icons/icon48.png" />
     <link rel="stylesheet" href="site.css" />
@@ -18,8 +18,9 @@
         TriPulse
       </a>
       <nav>
-        <a class="hide-sm" href="#product">Product</a>
-        <a class="hide-sm" href="#expanding">Roadmap</a>
+        <a class="hide-sm" href="#for">Who it’s for</a>
+        <a class="hide-sm" href="#features">Features</a>
+        <a class="hide-sm" href="#roadmap">Roadmap</a>
         <a href="pricing.html">Pricing</a>
         <a class="btn btn-primary" href="pricing.html">Get Pro</a>
       </nav>
@@ -27,7 +28,7 @@
 
     <section class="hero" aria-label="TriPulse hero">
       <div class="hero-media" aria-hidden="true">
-        <img src="assets/hero.jpg" alt="" />
+        <img src="assets/shots/telemetry.png" alt="" />
       </div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="hero-copy">
@@ -35,85 +36,197 @@
           <img src="icons/tripulse-512.png" alt="" width="42" height="42" />
           TriPulse
         </div>
-        <h1>Own every minute your AI work takes.</h1>
+        <h1>Want to know which AI you use most — and how long you spend?</h1>
         <p class="lede">
-          Local-first time tracking across Gemini, ChatGPT, and Claude — built for builders who are scaling how they ship with AI.
+          Chrome extension for Gemini, ChatGPT &amp; Claude. Live timer, prompt counts, project tags, billable hours — chat stays on your device.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="pricing.html">See plans</a>
-          <a class="btn btn-ghost" href="#product">How it works</a>
+          <a class="btn btn-ghost" href="#features">What it does</a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="product">
-      <div class="split">
-        <div class="visual">
-          <img src="assets/product.jpg" alt="TriPulse floating HUD concept on a dark workspace" />
-        </div>
-        <div>
-          <div class="section-head">
-            <span class="eyebrow">Product</span>
-            <h2>A live pulse for every AI session.</h2>
-            <p>
-              TriPulse sits beside your chat tools with a floating HUD, turn stamps, and exports that turn AI hours into client-ready proof.
-            </p>
-          </div>
-          <ul class="feature-list">
-            <li>
-              <strong>Multi-model coverage</strong>
-              Track Gemini, ChatGPT, and Claude in one rhythm — same workflow, same truth.
-            </li>
-            <li>
-              <strong>Privacy by architecture</strong>
-              Session data stays on-device by default. Chats are not uploaded for ads or training.
-            </li>
-            <li>
-              <strong>Pro for operators</strong>
-              Full exports, invoices, pause/resume, custom Arena identity, and Workspace Studio.
-            </li>
+    <section class="section plain" id="what">
+      <div class="section-head center">
+        <span class="eyebrow">What TriPulse is</span>
+        <h2>A local time tracker for the AI tools you already open every day.</h2>
+        <p>
+          When you work in Gemini, ChatGPT, or Claude, TriPulse runs a live HUD, stamps each turn, and builds a private timesheet — so you finally see minutes, prompts, and which model dominates your week.
+        </p>
+      </div>
+      <ul class="proof-row">
+        <li><strong>Which model most?</strong> AI Arena ranks Gemini vs ChatGPT vs Claude by real minutes.</li>
+        <li><strong>How long?</strong> Session timer + weekly telemetry graph + prompt pace.</li>
+        <li><strong>Private by default</strong> Session data stays in the browser. Chats are not uploaded.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="for">
+      <div class="section-head">
+        <span class="eyebrow">Built so nobody’s left out</span>
+        <h2>Same extension. Different jobs.</h2>
+        <p>
+          Whether you bill clients, ship product, study, or just want the truth about your AI habit — TriPulse covers the niches people actually use AI for.
+        </p>
+      </div>
+      <div class="niche-grid">
+        <article>
+          <span class="niche-tag">Freelancers &amp; consultants</span>
+          <h3>Bill the hours AI actually took</h3>
+          <p>Tag client projects, set an hourly rate, export CSV / Markdown / Pro invoices when the week closes.</p>
+        </article>
+        <article>
+          <span class="niche-tag">Agencies &amp; studios</span>
+          <h3>Prove AI effort per client</h3>
+          <p>Separate workspaces, recent signals per project, and exports you can drop into a client pack.</p>
+        </article>
+        <article>
+          <span class="niche-tag">Developers &amp; builders</span>
+          <h3>See which model ships your code</h3>
+          <p>Track coding sessions across Claude, ChatGPT, and Gemini — know your #1 tool without guessing.</p>
+        </article>
+        <article>
+          <span class="niche-tag">Founders &amp; operators</span>
+          <h3>Measure the AI cost of decisions</h3>
+          <p>Telemetry for research, drafting, and ops so you know where founder time actually goes.</p>
+        </article>
+        <article>
+          <span class="niche-tag">Students &amp; researchers</span>
+          <h3>Study time, not doomscroll</h3>
+          <p>Log prompts and minutes on each assistant. Keep a honest record of deep-work vs rabbit holes.</p>
+        </article>
+        <article>
+          <span class="niche-tag">Creators &amp; writers</span>
+          <h3>Draft time across models</h3>
+          <p>Compare how long outlines, edits, and rewrites take on each AI — then stick with what works.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head">
+        <span class="eyebrow">Real product · real UI</span>
+        <h2>Everything shipping in TriPulse today.</h2>
+        <p>Screens below are the actual extension interface — not stock art.</p>
+      </div>
+
+      <div class="feature-block">
+        <div class="feature-copy">
+          <span class="eyebrow">Live HUD</span>
+          <h3>Timer on the AI tab while you work</h3>
+          <p>Floating pulse on Gemini, ChatGPT, and Claude: live clock, prompt count, pace, project tag. Pause when you step away (Pro).</p>
+          <ul class="mini-list">
+            <li>Works on the three major chat AIs</li>
+            <li>Turn stamps without uploading chat text</li>
+            <li>Local-first by design</li>
           </ul>
         </div>
+        <figure class="shot-frame">
+          <img src="assets/shots/hud.png" alt="TriPulse live HUD on a ChatGPT tab showing timer, prompts, and pace" />
+        </figure>
+      </div>
+
+      <div class="feature-block reverse">
+        <div class="feature-copy">
+          <span class="eyebrow">Telemetry</span>
+          <h3>Minutes, prompts, billable — by project</h3>
+          <p>Filter by model, time range, and project. See session totals, prompt volume, and $ at your hourly rate.</p>
+          <ul class="mini-list">
+            <li>Gemini · ChatGPT · Claude filters</li>
+            <li>24h / 7D / 30D / custom windows</li>
+            <li>Recent signals history</li>
+          </ul>
+        </div>
+        <figure class="shot-frame">
+          <img src="assets/shots/telemetry.png" alt="TriPulse telemetry dashboard with activity graph and session totals" />
+        </figure>
+      </div>
+
+      <div class="feature-block">
+        <div class="feature-copy">
+          <span class="eyebrow">AI Arena</span>
+          <h3>Which model do you use most?</h3>
+          <p>Personal rankings by time spent. Optional community ladder (opt-in) syncs handle + minutes only — never chat contents.</p>
+          <ul class="mini-list">
+            <li>#1 most-used AI crowning</li>
+            <li>Personal breakdown bars</li>
+            <li>Longest session &amp; total prompts</li>
+          </ul>
+        </div>
+        <figure class="shot-frame">
+          <img src="assets/shots/arena.png" alt="TriPulse AI Arena ranking ChatGPT, Claude, and Gemini by time used" />
+        </figure>
+      </div>
+
+      <div class="feature-block reverse">
+        <div class="feature-copy">
+          <span class="eyebrow">Export</span>
+          <h3>Leave with proof, not screenshots</h3>
+          <p>Export reports as CSV, JSON, Markdown, or Pro HTML invoices — scoped to today, 7 days, filtered view, or all history.</p>
+          <ul class="mini-list">
+            <li>Client-ready formats</li>
+            <li>Pro unlocks full history + invoices</li>
+            <li>Workspace Studio: accents, avatar, handle</li>
+          </ul>
+        </div>
+        <figure class="shot-frame">
+          <img src="assets/shots/export.png" alt="TriPulse export sheet with CSV JSON Markdown and invoice options" />
+        </figure>
       </div>
     </section>
 
-    <section class="expand-band" id="expanding">
+    <section class="expand-band" id="roadmap">
       <div class="bg" aria-hidden="true">
-        <img src="assets/expand.jpg" alt="" />
+        <img src="assets/shots/arena.png" alt="" />
       </div>
       <div class="section">
         <div class="section-head">
-          <span class="eyebrow">Expanding</span>
-          <h2>Built for an AI stack that keeps growing.</h2>
-          <p>
-            Black Cap Studio is expanding TriPulse from a focused tracker into an operating layer for AI-heavy work — more surfaces, sharper reporting, stronger teams.
-          </p>
+          <span class="eyebrow">Roadmap</span>
+          <h2>Shipped now. Next for every niche.</h2>
+          <p>Honest roadmap tied to what TriPulse already does — then deeper workspace and more AI surfaces.</p>
         </div>
-        <div class="roadmap">
+        <div class="roadmap roadmap-rich">
           <article>
-            <div class="phase">Now</div>
-            <h3>Core platforms live</h3>
-            <p>Gemini, ChatGPT, and Claude tracking with local privacy and Pro monetization via Paddle.</p>
+            <div class="phase">Now · live</div>
+            <h3>Core pulse</h3>
+            <ul>
+              <li>Gemini / ChatGPT / Claude tracking</li>
+              <li>Live HUD + turn stamps</li>
+              <li>Telemetry graphs &amp; filters</li>
+              <li>AI Arena personal rankings</li>
+              <li>Exports + Pro invoices</li>
+              <li>Local privacy · Paddle checkout</li>
+            </ul>
           </article>
           <article>
             <div class="phase">Next</div>
-            <h3>Deeper workspace intelligence</h3>
-            <p>Richer project telemetry, client packs, and Arena growth for studios shipping with AI daily.</p>
+            <h3>Deeper for teams &amp; clients</h3>
+            <ul>
+              <li>Richer client / project packs</li>
+              <li>Sharper Arena for studios</li>
+              <li>Stronger reporting for retainers</li>
+              <li>Workspace intelligence upgrades</li>
+            </ul>
           </article>
           <article>
             <div class="phase">Beyond</div>
             <h3>More AI surfaces</h3>
-            <p>Expanding coverage as new assistants become part of professional workflows — one pulse across them.</p>
+            <ul>
+              <li>Coverage as new assistants join workflows</li>
+              <li>One pulse across more tools</li>
+              <li>Keep the same local-first promise</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
     <section class="section cta-band">
-      <span class="eyebrow">Checkout</span>
-      <h2>Start free. Upgrade when the hours matter.</h2>
+      <span class="eyebrow">Start free</span>
+      <h2>Stop guessing which AI ate your week.</h2>
       <p>
-        Secure payments by Paddle. Transparent pricing for Monthly, Yearly, and Lifetime Pro.
+        Free tracking on Gemini, ChatGPT &amp; Claude. Upgrade to Pro when you need full exports, invoices, pause/resume, and Workspace Studio.
       </p>
       <div class="hero-actions" style="justify-content: center">
         <a class="btn btn-primary" href="pricing.html">Open pricing</a>
